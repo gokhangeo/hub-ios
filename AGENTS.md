@@ -18,8 +18,10 @@ Yapılacaklar:
    Paket kimliği `com.gokhan.<ad>` biçiminde olsun; Ad Hoc profil her derlemede ASC API ile üretilir.
 4. `rea/codemagic.yaml` içine `ajandam-ios` örneğindeki gibi bir iş akışı ekle
    (`triggering: *main_push`, `when.changeset` yalnız o klasör).
-5. PR aç. Testler geçince main'e birleştirilir; Codemagic derler, imzalar ve
-   https://gokhangeo.github.io/imzali/ sayfasına "Yükle" kartı olarak koyar.
+5. Görev bitince kullanıcıya düğme bastırma: GitHub bağlayıcısıyla rea'da adı `codex/` ile başlayan
+   dalda, taslak OLMAYAN bir PR'ı kendin aç. rea'daki "Codex otomatik birleştir" iş akışı testleri çalıştırır,
+   geçerse main'e birleştirir; Codemagic derler, imzalar ve https://gokhangeo.github.io/imzali/ sayfasına
+   "Yükle" kartı olarak koyar. Bu depodaki değişiklikler için de aynı şekilde kendin PR aç.
 6. Ayrıntılar: `rea/codemagic/BENIOKU.md`.
 
 Zaten rea'da iOS sürümü olan uygulamalar (yeniden kurma, mevcudu güncelle):
